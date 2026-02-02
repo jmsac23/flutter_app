@@ -101,7 +101,7 @@ The image below shows the Sign Up screen used in this application:
 
 <p align="center">
   <img src="assets/images/signup_page.png" width="250" />
-  <img src="assets/images/otp_page.png" width="250" />
+  <img src="assets/images/profile_page.png" width="250" />
 </p>
 
 ---
