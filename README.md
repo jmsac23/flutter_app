@@ -9,7 +9,7 @@ It demonstrates API integration, state management, validation, testing, and clea
 
 This app uses the **ReqRes API** for authentication testing.
 
- **ReqRes API Limitation**
+**ReqRes API Limitation**
 
 ReqRes only allows **specific credentials** to return a successful response (`200 OK`).  
 Any other credentials will return an error response (`400 Bad Request`).
@@ -17,14 +17,16 @@ Any other credentials will return an error response (`400 Bad Request`).
 ### Valid Login Credentials
 
 Use the following credentials to log in successfully:
-Email: Email: eve.holt@reqres.in
+Email: eve.holt@reqres.in
 Password: cityslicka
 
 ### Login Screen Example
 
 The image below shows the Login screen used in this application:
 
-![Login Screen](assets/images/login_page.png)
+<p align="center">
+  <img src="assets/images/login_page.png" width="300" />
+</p>
 
 ---
 
@@ -32,7 +34,7 @@ The image below shows the Login screen used in this application:
 
 After a successful login, the app navigates to an **OTP (One-Time Password) verification screen**.
 
- **OTP API Limitation**
+**OTP API Limitation**
 
 The **ReqRes API does not provide an OTP verification endpoint**.  
 Because of this limitation, the OTP feature in this app is **simulated for demonstration purposes**.
@@ -51,9 +53,11 @@ Because of this limitation, the OTP feature in this app is **simulated for demon
 
 The image below shows the OTP verification screen:
 
-![OTP Screen](assets/images/otp_page.png)
+<p align="center">
+  <img src="assets/images/otp_page.png" width="300" />
+</p>
 
-##  Why This Approach Was Used
+## Why This Approach Was Used
 
 Since this project is intended for a **technical assessment**, the OTP flow focuses on:
 
@@ -70,12 +74,12 @@ The structure allows a real OTP API to be integrated easily in the future.
 
 This application includes a **Sign Up flow** to demonstrate account creation UI and validation.
 
- **Sign Up API Limitation**
+**Sign Up API Limitation**
 
 The **ReqRes API does not provide a real Sign Up / account creation API** that persists user data.  
 Because of this, the Sign Up feature in this app is implemented **without a backend connection**.
 
-###  How Sign Up Works in This App
+### How Sign Up Works in This App
 
 - Users can enter their email and required details
 - Input validation is fully implemented
@@ -85,21 +89,24 @@ Because of this, the Sign Up feature in this app is implemented **without a back
   - Navigation between steps
   - State management using Provider
 
- **Important Note**
+  **Important Note**
 
 - No user data is saved to a backend
 - No real account is created
 - This screen exists to showcase **UI flow, validation logic, and clean architecture**
 
-###  Sign Up Screen Example
+### Sign Up Screen Example
 
 The image below shows the Sign Up screen used in this application:
 
-| ![Sign Up](assets/images/signup_page.png) | ![Profile](assets/images/profile_setup.png) |
+<p align="center">
+  <img src="assets/images/signup_page.png" width="250" />
+  <img src="assets/images/otp_page.png" width="250" />
+</p>
 
 ---
 
-##  Why This Approach Was Used
+## Why This Approach Was Used
 
 For the purpose of a **technical assessment**, this implementation focuses on:
 
@@ -110,4 +117,3 @@ For the purpose of a **technical assessment**, this implementation focuses on:
 A real Sign Up API can be easily integrated later without changing the UI structure.
 
 ---
-
